@@ -1,0 +1,22 @@
+{
+  "name": "api-automation-framework",
+  "version": "1.0.0",
+  "description": "API test automation framework using Playwright",
+  "scripts": {
+    "test": "node scripts/run-tests.js",
+    "test:headed": "node scripts/run-tests.js --headed",
+    "test:smoke": "node scripts/run-tests.js --grep @smoke",
+    "report": "playwright show-report",
+    "report:dashboard": "node scripts/generate-report.js"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^12.9.0",
+    "@playwright/test": "^1.48.0",
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1",
+    "dotenv": "^16.4.5",
+    "multiple-cucumber-html-reporter": "^4.4.2",
+    "newman": "^6.2.2",
+    "playwright-bdd": "^9.2.1"
+  }
+}
